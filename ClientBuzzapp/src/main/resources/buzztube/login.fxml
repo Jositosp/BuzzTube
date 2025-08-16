@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import de.jensd.fx.glyphs.fontawesome.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="buzztube.LoginController">
+   <right>
+      <AnchorPane prefHeight="500.0" prefWidth="366.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="userFText" layoutX="102.0" layoutY="191.0" prefHeight="27.0" prefWidth="166.0" promptText="Username" style="-fx-background-color: transparent; -fx-border-color: #17d017; -fx-border-width: 0px 0px 2px 0px;" />
+            <PasswordField fx:id="passwordPText" layoutX="102.0" layoutY="236.0" prefHeight="27.0" prefWidth="168.0" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: #17d017; -fx-border-width: 0px 0px 2px 0px;" />
+            <FontAwesomeIcon fill="#17d017" glyphName="USER" layoutX="77.0" layoutY="214.0" size="18" text="" />
+            <FontAwesomeIcon fill="#17d017" glyphName="LOCK" layoutX="78.0" layoutY="257.0" size="18" text="" />
+            <Button fx:id="btnLogin" layoutX="143.0" layoutY="298.0" mnemonicParsing="false" onAction="#btnLoginClicked" prefHeight="33.0" prefWidth="84.0" style="-fx-background-color: #17d017;" text="Login" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Hyperlink fx:id="btnRecPass" layoutX="125.0" layoutY="450.0" onAction="#openRecoveryPassword" text="Forgot Your password?" textFill="#17d017" />
+            <ImageView fx:id="loginImg" fitHeight="57.0" fitWidth="69.0" layoutX="143.0" layoutY="97.0" pickOnBounds="true" preserveRatio="true" style="-fx-blend-mode: #20f320;">
+               <image>
+                  <Image url="@img/login.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="exit" layoutX="314.0" mnemonicParsing="false" onAction="#exit" prefHeight="30.0" prefWidth="46.0" style="-fx-background-color: transparent;" text="x" textFill="#17d017">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+            <Label fx:id="labelError" layoutX="126.0" layoutY="270.0" prefHeight="17.0" prefWidth="113.0" textFill="RED" />
+            <Hyperlink fx:id="btnRegistro" layoutX="159.0" layoutY="333.0" onAction="#openRegister" text="Sing in" textFill="#17d017">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Hyperlink>
+            <Button fx:id="eye" layoutX="280.0" layoutY="237.0" mnemonicParsing="false" style="-fx-background-color: transparent;">
+               <graphic>
+                  <FontAwesomeIcon fx:id="eyeIcon" fill="#17d017" glyphName="EYE" size="18" />
+               </graphic>
+            </Button>
+            <TextField fx:id="passwordRevealer" editable="false" layoutX="102.0" layoutY="236.0" prefHeight="27.0" prefWidth="166.0" style="-fx-background-color: transparent; -fx-border-color: #17d017; -fx-border-width: 0px 0px 2px 0px;" visible="false" />
+         </children>
+      </AnchorPane>
+   </right>
+   <center>
+      <AnchorPane prefHeight="500.0" prefWidth="375.0" styleClass="dark-background" stylesheets="@css/styles.css" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fx:id="imgLogo" fitHeight="220.0" fitWidth="273.0" layoutX="37.0" layoutY="124.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@img/logo.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

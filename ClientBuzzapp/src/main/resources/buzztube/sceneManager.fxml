@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="850.0" prefWidth="1435.0" styleClass="dark-background" stylesheets="@css/styles.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="buzztube.Controller">
+   <top>
+      <HBox prefHeight="125.0" prefWidth="200.0" styleClass="border-bottom" stylesheets="@css/styles.css" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fx:id="imgP" fitHeight="150.0" fitWidth="220.0" pickOnBounds="true" HBox.hgrow="ALWAYS">
+               <image>
+                  <Image url="@img/logo.png" />
+               </image>
+            </ImageView>
+            <Pane prefHeight="150.0" prefWidth="1178.0">
+               <children>
+                  <VBox alignment="CENTER" layoutX="1051.0" layoutY="-1.0" prefHeight="152.0" prefWidth="100.0" spacing="10.0">
+                     <children>
+                        <Pane fx:id="userPanel" prefHeight="113.0" prefWidth="100.0">
+                           <children>
+                              <Label fx:id="userName" alignment="CENTER" layoutY="79.0" prefHeight="18.0" prefWidth="100.0" text="Usuario" textFill="#3f81cd">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="25.0" layoutY="19.0" pickOnBounds="true" preserveRatio="true" VBox.vgrow="ALWAYS">
+                                 <image>
+                                    <Image url="@img/user.png" />
+                                 </image>
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </ImageView>
+                           </children>
+                        </Pane>
+                     </children>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </VBox>
+               </children>
+            </Pane>
+         </children>
+         <BorderPane.margin>
+            <Insets left="15.0" right="15.0" />
+         </BorderPane.margin>
+      </HBox>
+   </top>
+   <center>
+      <VBox prefHeight="200.0" prefWidth="100.0" styleClass="dark-background" stylesheets="@css/styles.css" BorderPane.alignment="CENTER">
+         <children>
+            <HBox prefHeight="100.0" prefWidth="200.0" styleClass="dark-background" stylesheets="@css/styles.css">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="100.0" prefWidth="173.0">
+                     <children>
+                        <Label fx:id="prueba" text="Videos" textFill="#676767">
+                           <font>
+                              <Font size="24.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <AnchorPane prefHeight="100.0" prefWidth="1254.0">
+                     <children>
+                        <Button fx:id="uploadBtn" layoutX="1121.0" layoutY="31.0" mnemonicParsing="false" onAction="#openUpload" style="-fx-background-color: transparent;" text="UPLOAD" textFill="#17d017">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Button>
+                        <Label fx:id="loading" layoutX="373.0" layoutY="16.0" text="LOADING" textFill="#17d017">
+                           <font>
+                              <Font name="System Bold" size="47.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </HBox>
+            <ScrollPane fx:id="scrollPane" fitToHeight="true" fitToWidth="true" prefHeight="200.0" prefWidth="200.0" styleClass="dark-background" stylesheets="@css/styles.css" VBox.vgrow="ALWAYS">
+               <content>
+                  <GridPane fx:id="videosGrid" prefHeight="0.0" prefWidth="0.0" styleClass="dark-background" stylesheets="@css/styles.css">
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                  </GridPane>
+               </content>
+            </ScrollPane>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

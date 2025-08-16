@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<Pane fx:id="videoCaratula" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="433.0" style="-fx-cursor: hand;" styleClass="shadow" stylesheets="@css/styles.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="buzztube.VideoController">
+   <children>
+      <ImageView fx:id="img" fitHeight="250.0" fitWidth="433.0" pickOnBounds="true" />
+      <HBox prefHeight="250.0" prefWidth="433.0" styleClass="gradient" stylesheets="@css/styles.css">
+         <children>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="250.0" prefWidth="346.0">
+               <children>
+                  <Label fx:id="titulo" prefHeight="58.0" prefWidth="198.0" text="Titulo" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                     <padding>
+                        <Insets left="10.0" />
+                     </padding>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" />
+               </padding>
+            </VBox>
+            <Pane prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
+            <VBox alignment="BOTTOM_CENTER" prefHeight="250.0" prefWidth="298.0">
+               <children>
+                  <Label fx:id="visitas" alignment="CENTER_RIGHT" prefHeight="58.0" prefWidth="184.0" text="visitas" textFill="WHITE">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets right="10.0" />
+                     </VBox.margin>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" />
+               </padding>
+            </VBox>
+         </children>
+      </HBox>
+      <Button fx:id="btnVideo" layoutY="-1.0" mnemonicParsing="false" onAction="#openV" prefHeight="250.0" prefWidth="433.0" style="-fx-background-color: transparent;" />
+   </children>
+</Pane>

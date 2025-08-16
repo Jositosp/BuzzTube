@@ -1,0 +1,36 @@
+# ===== Directorios de compilación / Maven =====
+/ClientBuzzapp/target/
+/ServerBZ/target/
+/**/bin/
+/**/build/
+
+# ===== Archivos de NetBeans =====
+/ClientBuzzapp/nbactions.xml
+/ClientBuzzapp/nbproject/private/
+/ServerBZ/nbactions.xml
+/ServerBZ/nbproject/private/
+/ClientBuzzapp/target/classes/.netbeans_automatic_build
+/ServerBZ/target/classes/.netbeans_automatic_build
+
+# ===== Archivos de VS Code =====
+.vscode/
+
+# ===== Certificados y keystores (seguridad) =====
+/ClientBuzzapp/src/main/resources/buzztube/SSL/*
+/ServerBZ/src/main/resources/Keystore/*
+
+# ===== Archivos temporales =====
+*.log
+*.class
+*.jar
+*.war
+*.iml
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# ===== Archivos de dependencias (solo si quieres subir tu pom.xml) =====
+# /ClientBuzzapp/pom.xml
+# /ServerBZ/pom.xml
